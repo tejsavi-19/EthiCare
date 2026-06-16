@@ -9,7 +9,7 @@ python-multipart
 Pillow
 opencv-python
 mediapipe
-tensorflow
+tensorflow-cpu
 numpy
 matplotlib
 scipy
