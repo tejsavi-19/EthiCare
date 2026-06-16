@@ -1,0 +1,59 @@
+ETHICARE PROJECT DEPLOYMENT GUIDE (VERCEL & RENDER)
+=====================================================
+
+To make your project live, follow these steps. We will deploy the Frontend to VERCEL and the Backend to RENDER.
+
+---
+
+PART 1: THE DATABASE (CRITICAL)
+---------------------------------
+Your project currently uses a LOCAL MySQL database. When you go live, the URL "localhost" will not work.
+1. Sign up for a free MySQL database at: https://aiven.io/mysql
+2. Create a database named `infant_pain`.
+3. Copy the "Connection URI" (it will look like mysql+pymysql://user:pass@host:port/db).
+4. Update your `app/database/db.py` to use an Environment Variable for the password/host.
+
+---
+
+PART 2: BACKEND DEPLOYMENT (RENDER.COM)
+----------------------------------------
+Vercel is not ideal for AI backends (TensorFlow is too large). Render is better for FastAPI.
+1. Create an account on https://render.com.
+2. Link your GitHub repository.
+3. Select "New" -> "Web Service".
+4. Set the following:
+   - Environment: Python
+   - Build Command: pip install -r requirements.txt
+   - Start Command: python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
+5. Add "Environment Variables":
+   - MYSQL_PASSWORD = (your cloud password)
+   - MYSQL_HOST = (your cloud host)
+6. Once deployed, Render will give you a URL like: https://ethicare-api.onrender.com
+
+---
+
+PART 3: FRONTEND DEPLOYMENT (VERCEL)
+-------------------------------------
+1. Open your Frontend code (the React folder).
+2. Create or Update `src/context/AuthContext.jsx`.
+3. Change the API_URL to your new Render URL:
+   const API_URL = "https://ethicare-api.onrender.com";
+4. Go to https://vercel.com.
+5. Click "Add New" -> "Project" and select your GitHub repo.
+6. Select the Framework as "Vite".
+7. Click "Deploy".
+
+---
+
+PART 4: CONNECTING THEM
+------------------------
+1. Once both are live, your Vercel URL (e.g., https://ethicare.vercel.app) is what you share with people.
+2. If you see CORS errors, ensure your Backend `app/main.py` has:
+   allow_origins=["*"] (which we already set up!)
+
+---
+
+SUMMARY OF FILES TO UPDATE BEFORE DEPLOYING:
+1. requirements.txt: (Already updated for you).
+2. app/database/db.py: (Update to use cloud database info).
+3. AuthContext.jsx: (Point to the LIVE backend URL instead of 127.0.0.1).

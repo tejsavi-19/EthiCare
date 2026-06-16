@@ -1,0 +1,369 @@
+2026-06-16 18:54:48 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 18:54:57 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 18:54:57 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 18:54:57 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 18:54:57 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 18:54:57 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 18:54:59 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 18:54:59 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 18:54:59 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 18:54:59 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 18:54:59 | WARNING  | app.services.prediction_service:load_or_build_model:100 - No saved model found at C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras. Building a fresh model with random weights. Predictions will NOT be meaningful until the model is trained.
+2026-06-16 18:54:59 | INFO     | app.services.prediction_service:build_mobilenetv2_model:57 - Building MobileNetV2 model …
+2026-06-16 18:55:01 | INFO     | app.services.prediction_service:build_mobilenetv2_model:82 - Model built: 2422468 trainable params
+2026-06-16 18:55:02 | INFO     | app.services.prediction_service:load_or_build_model:108 - Saved initialised model to C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 18:55:02 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 18:55:02 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 18:55:02 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 18:55:02 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 18:55:02 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 18:58:51 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 18:59:07 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 18:59:07 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 18:59:07 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 18:59:07 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 18:59:07 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 18:59:09 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 18:59:09 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 18:59:09 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 18:59:09 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 18:59:09 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 18:59:11 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 18:59:11 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 18:59:11 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 18:59:11 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 18:59:11 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 18:59:11 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 18:59:24 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 18:59:24 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 18:59:24 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 18:59:24 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 18:59:24 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 18:59:24 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 18:59:24 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 18:59:24 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 18:59:24 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 18:59:24 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 18:59:26 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 18:59:26 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 18:59:26 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 18:59:26 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 18:59:26 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 18:59:26 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:01:02 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:01:07 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:01:07 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:01:07 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:01:07 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:01:07 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:01:07 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:01:07 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:01:07 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:01:07 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:01:07 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:01:09 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:01:09 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:01:09 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:01:09 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:01:09 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:03:29 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:03:38 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:03:38 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:03:38 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:03:38 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:03:38 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:03:38 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:03:38 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:03:38 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:03:38 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:03:38 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:03:39 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:03:39 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:03:39 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:03:39 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:03:39 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:03:57 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:04:09 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:04:09 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:04:09 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:04:09 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:04:09 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:04:09 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:04:09 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:04:09 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:04:09 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:04:09 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:04:11 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:04:11 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:04:11 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:04:11 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:04:11 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:04:11 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:04:22 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:04:32 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:07:12 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:10:06 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:12:03 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:12:10 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:12:10 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:12:10 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:12:10 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:12:10 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:12:11 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:12:11 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:12:11 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:12:11 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:12:11 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:12:13 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:12:13 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:12:13 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:12:13 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:12:13 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:13:48 | INFO     | app.routes.pain_routes:register_infant:89 - Registered new infant: b12 (baby)
+2026-06-16 19:13:48 | ERROR    | app.routes.pain_routes:predict:117 - Image decoding failed: Could not decode image bytes into an OpenCV frame.
+2026-06-16 19:13:55 | ERROR    | app.routes.pain_routes:predict:117 - Image decoding failed: Could not decode image bytes into an OpenCV frame.
+2026-06-16 19:14:11 | ERROR    | app.routes.pain_routes:predict:117 - Image decoding failed: Could not decode image bytes into an OpenCV frame.
+2026-06-16 19:15:21 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:15:33 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:15:33 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:15:33 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:15:33 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:15:33 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:15:33 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:15:33 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:15:33 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:15:33 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:15:33 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:15:35 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:15:35 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:15:35 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:15:35 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:15:35 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:15:39 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:15:49 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:15:49 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:15:49 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:15:49 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:15:49 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:15:49 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:15:49 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:15:49 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:15:49 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:15:49 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:15:52 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:15:52 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:15:52 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:15:52 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:15:52 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:15:52 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:16:04 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:16:04 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:16:04 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:16:04 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:16:04 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:16:05 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:16:05 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:16:05 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:16:05 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:16:05 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:16:07 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:16:07 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:16:07 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:16:07 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:16:07 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:16:21 | DEBUG    | app.utils.image_utils:save_uploaded_image:88 - Saved uploaded image → C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\uploads\afd2f9c06784443580b703d73bf78439.mp4
+2026-06-16 19:16:21 | WARNING  | app.services.face_detection:__init__:52 - Using ONLY Haar Cascade for face detection.
+2026-06-16 19:16:21 | INFO     | app.services.face_detection:__init__:56 - FaceDetector initialised (confidence=0.5, model_selection=0)
+2026-06-16 19:16:21 | DEBUG    | app.services.face_detection:detect_and_crop:89 - MediaPipe found no face; trying Haar cascade …
+2026-06-16 19:16:23 | DEBUG    | app.services.face_detection:_haar_fallback:152 - Haar cascade fallback detected face: x=874 y=422 w=279 h=279
+2026-06-16 19:16:28 | INFO     | app.services.prediction_service:predict_pain:180 - Prediction → level='Severe Pain' score=0.404 face_detected=True
+2026-06-16 19:16:28 | WARNING  | app.routes.pain_routes:predict:141 - ⚠ Severe pain alert for infant b12 – confidence 40%
+2026-06-16 19:18:10 | INFO     | app.routes.pain_routes:register_infant:89 - Registered new infant: b11 (baby)
+2026-06-16 19:18:11 | DEBUG    | app.utils.image_utils:save_uploaded_image:88 - Saved uploaded image → C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\uploads\263aedf2d8514c6bb56b70ff94f639c4.mp4
+2026-06-16 19:18:11 | DEBUG    | app.services.face_detection:detect_and_crop:89 - MediaPipe found no face; trying Haar cascade …
+2026-06-16 19:18:12 | DEBUG    | app.services.face_detection:_haar_fallback:152 - Haar cascade fallback detected face: x=874 y=422 w=279 h=279
+2026-06-16 19:18:13 | INFO     | app.services.prediction_service:predict_pain:180 - Prediction → level='Severe Pain' score=0.404 face_detected=True
+2026-06-16 19:18:13 | WARNING  | app.routes.pain_routes:predict:141 - ⚠ Severe pain alert for infant b11 – confidence 40%
+2026-06-16 19:18:42 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:19:13 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:19:13 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:19:13 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:19:13 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:19:13 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:19:13 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:19:13 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:19:13 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:19:13 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:19:13 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:19:16 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:19:16 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:19:16 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:19:16 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:19:16 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:19:18 | DEBUG    | app.utils.image_utils:save_uploaded_image:88 - Saved uploaded image → C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\uploads\469c4f44a11d4eb78152c20aa69ae3c4.mp4
+2026-06-16 19:19:18 | WARNING  | app.services.face_detection:__init__:52 - Using ONLY Haar Cascade for face detection.
+2026-06-16 19:19:18 | INFO     | app.services.face_detection:__init__:56 - FaceDetector initialised (confidence=0.5, model_selection=0)
+2026-06-16 19:19:18 | DEBUG    | app.services.face_detection:detect_and_crop:89 - MediaPipe found no face; trying Haar cascade …
+2026-06-16 19:19:19 | DEBUG    | app.services.face_detection:_haar_fallback:152 - Haar cascade fallback detected face: x=874 y=422 w=279 h=279
+2026-06-16 19:19:31 | INFO     | app.services.prediction_service:predict_pain:180 - Prediction → level='Severe Pain' score=0.404 face_detected=True
+2026-06-16 19:19:31 | WARNING  | app.routes.pain_routes:predict:141 - ⚠ Severe pain alert for infant b11 – confidence 40%
+2026-06-16 19:22:16 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:22:30 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:22:30 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:22:30 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:22:30 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:22:30 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:22:30 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:22:30 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:22:30 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:22:30 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:22:30 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:22:32 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:22:32 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:22:32 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:22:32 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:22:32 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:22:32 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:22:46 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:22:46 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:22:46 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:22:46 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:22:46 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:22:46 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:22:46 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:22:46 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:22:46 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:22:46 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:22:49 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:22:49 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:22:49 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:22:49 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:22:49 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:23:08 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:23:25 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:23:34 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:23:34 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:23:34 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:23:34 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:23:34 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:23:34 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:23:34 | INFO     | app.database.db:check_db_connection:70 - Database connection OK
+2026-06-16 19:23:34 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:23:34 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:23:34 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:23:36 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:23:36 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:23:36 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:23:36 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:23:36 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:35:50 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:36:05 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:36:06 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:36:06 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:36:06 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:36:06 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:36:06 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:36:06 | INFO     | app.database.db:check_db_connection:72 - Database connection OK
+2026-06-16 19:36:06 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:36:06 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:36:06 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:36:07 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:36:07 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:36:07 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:36:07 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:36:07 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:48:39 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:48:51 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:48:51 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:48:51 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:48:51 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:48:51 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:48:51 | CRITICAL | app.main:lifespan:41 - Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl-mode'. Did you mean 'sql_mode'?
+2026-06-16 19:48:58 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:48:58 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:48:58 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:48:58 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:48:58 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:48:58 | CRITICAL | app.main:lifespan:41 - Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl-mode'. Did you mean 'sql_mode'?
+2026-06-16 19:50:07 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:50:14 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:50:14 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:50:14 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:50:14 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:50:14 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:50:14 | CRITICAL | app.main:lifespan:41 - Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl-mode'. Did you mean 'sql_mode'?
+2026-06-16 19:51:32 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:51:38 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:51:38 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:51:38 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:51:38 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:51:38 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:51:38 | CRITICAL | app.main:lifespan:41 - Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl_mode'. Did you mean 'sql_mode'?
+2026-06-16 19:52:23 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:52:23 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:52:23 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:52:23 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:52:23 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:52:23 | CRITICAL | app.main:lifespan:41 - Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl_mode'. Did you mean 'sql_mode'?
+2026-06-16 19:52:33 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:52:33 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:52:33 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:52:33 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:52:33 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:52:33 | CRITICAL | app.main:lifespan:41 - Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl_mode'. Did you mean 'sql_mode'?
+2026-06-16 19:53:04 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:53:09 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:53:09 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:53:09 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:53:09 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:53:09 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:53:11 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:53:11 | INFO     | app.database.db:check_db_connection:82 - Database connection OK
+2026-06-16 19:53:11 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:53:11 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:53:11 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:53:12 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:53:12 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:53:12 | ERROR    | app.main:lifespan:56 - Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+2026-06-16 19:53:12 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:53:12 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:53:58 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:54:05 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:54:05 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:54:05 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:54:05 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:54:05 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:54:06 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:54:06 | INFO     | app.database.db:check_db_connection:82 - Database connection OK
+2026-06-16 19:54:06 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:54:06 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:54:06 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:54:07 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:54:07 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:54:07 | WARNING  | app.services.heatmap_service:_build_grad_model:139 - Standard Grad-CAM model build failed: Output with path `0` is not connected to `inputs`. Trying fallback...
+2026-06-16 19:54:07 | INFO     | app.services.heatmap_service:__init__:34 - GradCAM initialised with conv layer 'out_relu'
+2026-06-16 19:54:07 | INFO     | app.services.prediction_service:initialise_model:120 - Prediction service initialised.
+2026-06-16 19:54:07 | INFO     | app.main:lifespan:54 - AI model loaded ✓
+2026-06-16 19:54:07 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:54:07 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 19:54:22 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …
+2026-06-16 19:54:32 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:54:36 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\logs
+2026-06-16 19:54:36 | INFO     | app.main:lifespan:31 - ============================================================
+2026-06-16 19:54:36 | INFO     | app.main:lifespan:32 -   Neonatal Pain Detection API  –  Starting up …
+2026-06-16 19:54:36 | INFO     | app.main:lifespan:33 - ============================================================
+2026-06-16 19:54:36 | INFO     | app.main:lifespan:36 - Creating database tables …
+2026-06-16 19:54:37 | INFO     | app.main:lifespan:39 - Database tables OK
+2026-06-16 19:54:38 | INFO     | app.database.db:check_db_connection:82 - Database connection OK
+2026-06-16 19:54:38 | INFO     | app.main:lifespan:46 - MySQL connection verified ✓
+2026-06-16 19:54:38 | INFO     | app.main:lifespan:51 - Initialising AI model (MobileNetV2) …
+2026-06-16 19:54:38 | INFO     | app.services.prediction_service:load_or_build_model:97 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\model\pain_video_model.keras
+2026-06-16 19:54:38 | INFO     | app.services.heatmap_service:_build_grad_model:96 - Found layer 'out_relu' within nested model 'mobilenetv2_1.00_224'
+2026-06-16 19:54:38 | INFO     | app.services.heatmap_service:_build_grad_model:127 - Grad-CAM targeting layer: out_relu
+2026-06-16 19:54:39 | WARNING  | app.services.heatmap_service:_build_grad_model:139 - Standard Grad-CAM model build failed: Output with path `0` is not connected to `inputs`. Trying fallback...
+2026-06-16 19:54:39 | INFO     | app.services.heatmap_service:__init__:34 - GradCAM initialised with conv layer 'out_relu'
+2026-06-16 19:54:39 | INFO     | app.services.prediction_service:initialise_model:120 - Prediction service initialised.
+2026-06-16 19:54:39 | INFO     | app.main:lifespan:54 - AI model loaded ✓
+2026-06-16 19:54:39 | INFO     | app.main:lifespan:58 - Startup complete – API is ready.
+2026-06-16 19:54:39 | INFO     | app.main:lifespan:59 - Swagger UI → http://localhost:8000/docs
+2026-06-16 20:01:21 | INFO     | app.main:lifespan:64 - Shutting down Neonatal Pain Detection API …

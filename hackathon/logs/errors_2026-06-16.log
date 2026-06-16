@@ -1,0 +1,50 @@
+2026-06-16T18:55:02.842561+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T18:59:11.857723+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T18:59:26.161691+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:01:09.215132+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:03:39.434386+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:04:11.850228+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:12:13.541783+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:13:48.892439+0530 | ERROR | app.routes.pain_routes:predict:117 | Image decoding failed: Could not decode image bytes into an OpenCV frame.
+
+2026-06-16T19:13:55.511629+0530 | ERROR | app.routes.pain_routes:predict:117 | Image decoding failed: Could not decode image bytes into an OpenCV frame.
+
+2026-06-16T19:14:11.323990+0530 | ERROR | app.routes.pain_routes:predict:117 | Image decoding failed: Could not decode image bytes into an OpenCV frame.
+
+2026-06-16T19:15:35.300715+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:15:52.078718+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:16:07.428152+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:19:16.957562+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:22:32.860922+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:22:49.167593+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:23:36.908561+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:36:07.802624+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+
+2026-06-16T19:48:51.188127+0530 | CRITICAL | app.main:lifespan:41 | Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl-mode'. Did you mean 'sql_mode'?
+
+2026-06-16T19:48:58.617144+0530 | CRITICAL | app.main:lifespan:41 | Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl-mode'. Did you mean 'sql_mode'?
+
+2026-06-16T19:50:14.076702+0530 | CRITICAL | app.main:lifespan:41 | Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl-mode'. Did you mean 'sql_mode'?
+
+2026-06-16T19:51:38.282539+0530 | CRITICAL | app.main:lifespan:41 | Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl_mode'. Did you mean 'sql_mode'?
+
+2026-06-16T19:52:23.816995+0530 | CRITICAL | app.main:lifespan:41 | Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl_mode'. Did you mean 'sql_mode'?
+
+2026-06-16T19:52:33.476168+0530 | CRITICAL | app.main:lifespan:41 | Failed to create DB tables: Connection.__init__() got an unexpected keyword argument 'ssl_mode'. Did you mean 'sql_mode'?
+
+2026-06-16T19:53:12.551134+0530 | ERROR | app.main:lifespan:56 | Model initialisation failed: Output with path `0` is not connected to `inputs`. Predictions will error at runtime.
+

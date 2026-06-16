@@ -1,0 +1,16 @@
+2026-04-10 10:08:15 | INFO     | app.utils.image_utils:configure_logging:74 - Logging configured. Log directory: C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\logs
+2026-04-10 10:08:15 | INFO     | app.main:lifespan:32 - ============================================================
+2026-04-10 10:08:15 | INFO     | app.main:lifespan:33 -   Neonatal Pain Detection API  –  Starting up …
+2026-04-10 10:08:15 | INFO     | app.main:lifespan:34 - ============================================================
+2026-04-10 10:08:15 | INFO     | app.main:lifespan:37 - Creating database tables …
+2026-04-10 10:08:15 | INFO     | app.main:lifespan:40 - Database tables OK
+2026-04-10 10:08:15 | INFO     | app.database.db:check_db_connection:78 - Database connection OK
+2026-04-10 10:08:15 | INFO     | app.main:lifespan:47 - MySQL connection verified ✓
+2026-04-10 10:08:15 | INFO     | app.main:lifespan:52 - Initialising AI model (MobileNetV2) …
+2026-04-10 10:08:15 | INFO     | app.services.prediction_service:load_or_build_model:115 - Loading saved model from C:\Users\tejas\OneDrive\Desktop\ETHICARE HACKATHON\hackathon\backend\model\pain_video_model.keras
+2026-04-10 10:08:22 | INFO     | app.services.heatmap_service:_build_grad_model:132 - Grad-CAM targeting layer: out_relu
+2026-04-10 10:08:22 | WARNING  | app.services.prediction_service:initialise_model:143 - Grad-CAM could not be initialised: The layer sequential has never been called and thus has no defined output.. Heatmaps will be disabled.
+2026-04-10 10:08:22 | INFO     | app.services.prediction_service:initialise_model:146 - Prediction service initialised.
+2026-04-10 10:08:22 | INFO     | app.main:lifespan:55 - AI model loaded ✓
+2026-04-10 10:08:22 | INFO     | app.main:lifespan:59 - Startup complete – API is ready.
+2026-04-10 10:08:22 | INFO     | app.main:lifespan:60 - Swagger UI → http://localhost:8000/docs
